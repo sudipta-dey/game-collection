@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1",
+    "title": "Elden Ring",
+    "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co4jni.jpg",
+    "genre": "RPG",
+    "releaseYear": 2022,
+    "platform": ["PS5", "Xbox", "PC"]
+  },
+  {
+    "id": "2",
+    "title": "Hollow Knight",
+    "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1rgi.jpg",
+    "genre": "Platformer",
+    "releaseYear": 2017,
+    "platform": ["PC", "Switch"]
+  },
+  {
+    "id": "3",
+    "title": "Hades",
+    "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7i5o.jpg",
+    "genre": "Roguelike",
+    "releaseYear": 2020,
+    "platform": ["PC", "Switch", "PS5"]
+  },
+  {
+    "id": "4",
+    "title": "Celeste",
+    "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1nsa.jpg",
+    "genre": "Platformer",
+    "releaseYear": 2018,
+    "platform": ["PC", "Switch"]
+  },
+  {
+    "id": "5",
+    "title": "Disco Elysium",
+    "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1nd8.jpg",
+    "genre": "RPG",
+    "releaseYear": 2019,
+    "platform": ["PC", "PS5"]
+  },
+  {
+    "id": "6",
+    "title": "Dead Cells",
+    "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1y7f.jpg",
+    "genre": "Roguelike",
+    "releaseYear": 2018,
+    "platform": ["PC", "Switch", "PS5"]
+  },
+  {
+    "id": "7",
+    "title": "Stardew Valley",
+    "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co21ms.jpg",
+    "genre": "Simulation",
+    "releaseYear": 2016,
+    "platform": ["PC", "Switch"]
+  },
+  {
+    "id": "8",
+    "title": "Slay the Spire",
+    "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co1iyf.jpg",
+    "genre": "Strategy",
+    "releaseYear": 2019,
+    "platform": ["PC", "Switch"]
+  },
+  {
+    "id": "9",
+    "title": "Outer Wilds",
+    "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2fcn.jpg",
+    "genre": "Adventure",
+    "releaseYear": 2019,
+    "platform": ["PC", "PS5", "Xbox"]
+  },
+  {
+    "id": "10",
+    "title": "Returnal",
+    "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lkm.jpg",
+    "genre": "Roguelike",
+    "releaseYear": 2021,
+    "platform": ["PS5", "PC"]
+  }
+]
